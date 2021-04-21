@@ -2,7 +2,7 @@
 
 ## Expenses
 
-When I intend to create a new expense, I would like to have an option to:
+When I intend to create a new expense, I would like to have an option:
 * Assign the expense to a user or users
 * Set an expense amount
 * Allocate portions owed by users assigned to expense
@@ -12,15 +12,16 @@ When I intend to settle my current outstanding expenses, I would like to have an
 * Enter an amount to settle up
 * Select where I want my funds to come from
 
-
-# Groups
+## Groups
 
 When I intend to create a group, I would like to have an option:
 * To assign a group name
 * To assign group members
 
-When I am viewing a group, I would like to have an option:
-* 
+When I am viewing a group, I would like to have:
+* A list of all expenses
+* An option to add new expenses
+* An option to settle the expenses of the currently selected group
 
 # Profile
 
