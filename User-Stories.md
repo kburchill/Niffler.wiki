@@ -5,7 +5,7 @@
 When I intend to create a new expense, I would like to have an option:
 * To assign the expense to users
 * To set an expense amount
-* To optionally enter multiple users with assigned portions
+* To assigned portions to users
 
 When I intend to settle my current outstanding expenses, I would like to have an option:
 * Of which users I want to settle expenses with
