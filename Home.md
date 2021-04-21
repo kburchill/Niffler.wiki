@@ -1,5 +1,10 @@
 Welcome to the Niffler wiki!
 
-## [Database Schema](https://github.com/kburchill/Niffler/wiki/Database-Schema)
 ## [Feature List](https://github.com/kburchill/Niffler/wiki/Features-List)
+The list of features the for minimum viable product.
+
+## [Database Schema](https://github.com/kburchill/Niffler/wiki/Database-Schema)
+Our schema for our PostgreSQL database.
+
 ## [Routes](https://github.com/kburchill/Niffler/wiki/Routes)
+Routes for front-end content and back-end API calls.
