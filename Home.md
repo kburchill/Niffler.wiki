@@ -8,3 +8,6 @@ Our schema for our PostgreSQL database.
 
 ## [Routes](https://github.com/kburchill/Niffler/wiki/Routes)
 Routes for front-end content and back-end API calls.
+
+## [User Stories](https://github.com/kburchill/Niffler/wiki/User-Stories)
+User stories for our app.
