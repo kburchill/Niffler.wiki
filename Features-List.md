@@ -1,4 +1,4 @@
-Here are the MVP features for our Niffler app.
+Listed below are the MVP features for our Niffler app.
 
 ## 1. Signup/Login, Logout, Demo Login
 - Users can sign up, log in, and log out.
