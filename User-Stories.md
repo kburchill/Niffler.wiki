@@ -12,11 +12,13 @@ When I intend to settle my current outstanding expenses, I would like to have an
 * To enter an amount to settle up
 * To select where I want my funds to come from
 
-Settle Expense
-
 
 # Groups
 
+When I intend to interact with a group, I would like to have an option:
+* To create a group
+* To assign a group name
+* To assign group members
 
 * As a logged in user, I would li
 
