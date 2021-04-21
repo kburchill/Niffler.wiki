@@ -23,7 +23,12 @@ When I am viewing a group, I would like to have:
 * An option to add new expenses
 * An option to settle the expenses of the currently selected group
 
-# Profile
+## Profile
+
+When I click on my profile, I would like to have:
+* The ability to set a profile photo
+* My personal information with the ability to edit
+
 
 
 
