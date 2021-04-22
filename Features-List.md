@@ -14,7 +14,7 @@ Listed below are the MVP features for our Niffler app.
 
 ## 3. Bills/Settling Up
 * Users in a group can lend/borrow money from other group members.
-  * Users can lend/borrow from non-group members under the category "Non-group expenses".
+* Users can lend/borrow from non-group members under the category "Non-group expenses".
 * Groups can choose to "Settle Up" remaining expenses, evening loans and debts. The final amounts owed are displayed on the group page.
 
 ## 4. Transaction History
