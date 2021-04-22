@@ -6,11 +6,13 @@ When I intend to create a new expense, I would like to have an option to:
 * Assign the expense to a user or users
 * Set an expense amount
 * Allocate portions owed by users assigned to expense
+* Add a comment
 
 When I intend to update an expense, I would like to have an option to:
-* Change the total amount of expense
+* Change the total amount of an expense
 * Add or remove users assigned to expense
 * Change portions owed by individual users
+* Edit my comments
 * Delete the expense
 
 When I intend to settle my current outstanding expenses, I would like to have an option:
