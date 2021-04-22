@@ -11,9 +11,13 @@ Listed below are the MVP features for our Niffler app.
 * Logged in users can create groups and invite members.
 * Logged in users can join groups.
 * All users can view members of a group.
+* Users can leave a group they have joined.
 
-## 3. Bills/Settling Up
-* Users in a group can lend/borrow money from other group members.
+## 3. Bills/Expenses/Settling Up
+* Users in a group can lend/borrow a certain amount of money from other group members.
+ * Expenses can be split among specific people in the group, or the group as a whole.
+* Users can update or edit ongoing loans by changing the expense amount or assigning/removing different users to the expense.
+* Users can delete expenses.
 * Users can lend/borrow from non-group members under the category "Non-group expenses".
 * Groups can choose to "Settle Up" remaining expenses, evening loans and debts. The final amounts owed are displayed on the group page.
 
