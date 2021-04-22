@@ -28,13 +28,14 @@ When I am viewing a group, I would like to have:
 * A list of all expenses
 * An option to add new expenses
 * An option to settle the expenses of the currently selected group
+* The ability to remove myself from the group
 
 ## Profile
 
 When I click on my profile, I would like to have:
 * The ability to set a profile photo
 * My personal information with the ability to edit
-
+* The ability to delete my profile
 
 
 
