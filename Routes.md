@@ -9,6 +9,8 @@
 
 ### /api/groups (POST) - Create a group.
 
+### /api/groups (PATCH) - Edit a group.
+
 ### /api/groups/:groupId (GET) - Get group transactions.
 
 ### /api/users/:userId (GET) - Get transactions between myself and the user.
