@@ -7,17 +7,16 @@
 
 # Backend Routes
 
-### /api/groups (POST)
+### /api/groups (POST) - Create a group.
 
-### /api/groups/:groupId (GET)
+### /api/groups/:groupId (GET) - Get group transactions.
 
-### /api/groups/:groupId/transactions (GET)
+### /api/users/:userId (GET) - Get transactions between myself and the user.
 
-### /api/groups/:groupId/transactions (POST)
+### /api/transactions (POST) - Create a transaction.
 
-### /api/users/:userId/transactions (GET)
+### /api/transactions (PATCH) - Edit a transaction.
 
-## /api/users/:userId/transactions (POST)
-
+### /api/transactions (DELETE) - Delete a transaction.
 
 
