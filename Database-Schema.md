@@ -1,1 +1,1 @@
-DB schema here
+![](https://lucid.app/publicSegments/view/c7ae2de7-ba52-4105-856e-945119e11820/image.jpeg)
