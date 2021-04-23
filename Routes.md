@@ -1,1 +1,4 @@
-Routes will be here
+# Frontend Routes
+## /
+
+# Backend Routes
