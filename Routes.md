@@ -3,7 +3,7 @@
 
 ### /groups/:groupId - Group page
 
-## /users/:userId - User page
+### /users/:userId - User page
 
 # Backend Routes
 
