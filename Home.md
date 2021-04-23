@@ -1,4 +1,4 @@
-Welcome to the Niffler wiki! Niffler is a clone of Splitwise, the popular cost-sharing site. 
+Welcome to the Niffler wiki! Niffler is a clone of Splitwise, the popular cost-sharing site.  
 Niffler aims to calculate group expenses and settle debts - in the currency of the Harry Potter world! (Galleons, Sickles, Knuts)
 
 ## [Feature List](https://github.com/kburchill/Niffler/wiki/Features-List)
